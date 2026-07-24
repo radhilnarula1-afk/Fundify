@@ -1,0 +1,231 @@
+[
+  {
+    "id": "startup-1",
+    "ownerId": "founder-1",
+    "companyName": "AetherHealth AI",
+    "tagline": "Autonomous clinical documentation & diagnostic copilot for ICU physicians",
+    "industry": "Healthcare AI",
+    "description": "AetherHealth eliminates 3.5 hours of daily charting for critical care physicians using real-time audio ambient intelligence fine-tuned on EHR records and clinical trial guidelines.",
+    "problem": "Physicians spend 40% of their working hours typing clinical notes instead of treating patients, leading to physician burnout and $120B annual administrative waste in US hospitals.",
+    "solution": "HIPAA-compliant ambient voice agent that listens during rounds, extracts ICD-10 codes, writes SOAP notes instantly, and cross-references patient lab trends against FDA drug interaction guidelines.",
+    "marketSize": "$48B Global Healthtech AI market growing at 34% CAGR",
+    "businessModel": "SaaS per-physician license ($850/mo) + enterprise hospital system API integration tier ($50k base)",
+    "revenue": 42000,
+    "monthlyGrowthRate": 18.5,
+    "traction": "Contracted with 3 hospital networks, 140 active daily physicians, $504k ARR with 100% net retention over 9 months.",
+    "fundingStage": "SEED",
+    "amountRaising": 2500000,
+    "valuationCap": 12000000,
+    "geography": "San Francisco, CA (US)",
+    "website": "https://aetherhealth.ai",
+    "teamMembers": [
+      {
+        "name": "Dr. Elena Rostova",
+        "role": "CEO & Co-founder",
+        "bio": "Former Chief Resident at Johns Hopkins, MD/PhD in Medical Informatics"
+      },
+      {
+        "name": "Marcus Chen",
+        "role": "CTO & Co-founder",
+        "bio": "Ex-Senior AI Engineer at DeepMind, 6 AI patents in NLP & speech recognition"
+      }
+    ],
+    "pitchDeckUrl": "https://cloudinary.com/fundify/aetherhealth_deck.pdf",
+    "pitchDeckTextContent": "Executive Pitch Deck covering Problem (ICU Burnout), Solution (Aether Ambient AI), TAM ($48B), Financials ($504k ARR, 82% Gross Margin), and Seed Raise ($2.5M for clinical trial deployment).",
+    "demoVideoUrl": "https://vimeo.com/aetherhealth-icu-demo",
+    "documentUrls": [
+      "https://cloudinary.com/fundify/aetherhealth_hipaa_security_audit.pdf",
+      "https://cloudinary.com/fundify/aetherhealth_financial_model.xlsx"
+    ],
+    "verificationStatus": "VERIFIED",
+    "isPublished": true,
+    "readinessScore": 98,
+    "createdAt": "2026-01-15T00:00:00.000Z",
+    "updatedAt": "2026-07-21T08:47:32.885Z"
+  },
+  {
+    "id": "startup-2",
+    "ownerId": "founder-2",
+    "companyName": "OrbitGrid Zero",
+    "tagline": "Autonomous microgrid load-balancing platform using edge AI",
+    "industry": "CleanTech / Energy",
+    "description": "OrbitGrid optimizes renewable energy storage and grid-side arbitrage for commercial real estate and industrial microgrids.",
+    "problem": "Industrial facilities waste up to 30% of solar & battery power during peak demand surges due to legacy static grid controllers.",
+    "solution": "Edge micro-controller box with predictive AI models forecasting weather patterns, spot energy prices, and facility load 24 hours ahead.",
+    "marketSize": "$62B Microgrid & Energy Management Market",
+    "businessModel": "Hardware lease + 20% shared energy savings performance fee",
+    "revenue": 18000,
+    "monthlyGrowthRate": 12,
+    "traction": "Deployed across 12 manufacturing facilities in Texas and California, reduced client electricity bills by avg 24%.",
+    "fundingStage": "PRE_SEED",
+    "amountRaising": 1200000,
+    "valuationCap": 6500000,
+    "geography": "Austin, TX (US)",
+    "website": "https://orbitgridzero.io",
+    "teamMembers": [
+      {
+        "name": "Siddharth Nair",
+        "role": "CEO",
+        "bio": "Former Power Systems Engineer at Tesla Energy"
+      },
+      {
+        "name": "Jessica Vance",
+        "role": "Head of Business Dev",
+        "bio": "Ex-Schneider Electric Smart Grid Director"
+      }
+    ],
+    "pitchDeckUrl": "https://cloudinary.com/fundify/orbitgrid_deck.pdf",
+    "demoVideoUrl": "https://youtube.com/watch?v=orbitgrid-hardware-demo",
+    "documentUrls": [
+      "https://cloudinary.com/fundify/orbitgrid_patent_filings.pdf"
+    ],
+    "verificationStatus": "VERIFIED",
+    "isPublished": true,
+    "readinessScore": 84,
+    "createdAt": "2026-03-01T00:00:00.000Z",
+    "updatedAt": "2026-07-18T00:00:00.000Z"
+  },
+  {
+    "id": "startup-3",
+    "ownerId": "founder-3",
+    "companyName": "NexusFlow Protocol",
+    "tagline": "Zero-trust API security & real-time prompt-injection defense for LLM apps",
+    "industry": "Cybersecurity",
+    "description": "NexusFlow wraps enterprise LLM pipelines with microsecond latency policy guardrails preventing data exfiltration and prompt attacks.",
+    "problem": "Enterprise adoption of GenAI is bottlenecked by security fears around data leakage, hallucinated SQL execution, and jailbreaks.",
+    "solution": "Inline proxy firewall evaluating inputs and outputs against dynamic threat models with sub-5ms latency.",
+    "marketSize": "$31B Application Security & AI Safety Market",
+    "businessModel": "Usage-based per 1M API tokens inspected ($0.08/1M) + $2.5k/mo base tier",
+    "revenue": 85000,
+    "monthlyGrowthRate": 25,
+    "traction": "$1.02M ARR, 45 enterprise customers including 2 Fortune 500 financial institutions.",
+    "fundingStage": "SERIES_A",
+    "amountRaising": 8000000,
+    "valuationCap": 38000000,
+    "geography": "New York, NY (US)",
+    "website": "https://nexusflow.security",
+    "teamMembers": [
+      {
+        "name": "Alexandre Dubois",
+        "role": "Founder & CEO",
+        "bio": "Ex-NSA Cybersecurity Researcher, 2x exited founder"
+      }
+    ],
+    "pitchDeckUrl": "https://cloudinary.com/fundify/nexusflow_series_a.pdf",
+    "documentUrls": [],
+    "verificationStatus": "VERIFIED",
+    "isPublished": true,
+    "readinessScore": 96,
+    "createdAt": "2025-11-10T00:00:00.000Z",
+    "updatedAt": "2026-07-21T00:00:00.000Z"
+  },
+  {
+    "companyName": "fundify",
+    "tagline": "we provide startups what they need ",
+    "industry": "b2b saas",
+    "description": "",
+    "problem": "",
+    "solution": "",
+    "marketSize": "$5B+ TAM",
+    "businessModel": "B2B Enterprise SaaS",
+    "revenue": 0,
+    "monthlyGrowthRate": 10,
+    "traction": "",
+    "fundingStage": "SEED",
+    "amountRaising": 1500000,
+    "valuationCap": 8000000,
+    "geography": "mumbai,india",
+    "website": "https://google.com",
+    "pitchDeckUrl": "",
+    "pitchDeckTextContent": "",
+    "demoVideoUrl": "",
+    "teamMembers": [
+      {
+        "name": "",
+        "role": "",
+        "bio": ""
+      }
+    ],
+    "id": "startup-1784624695747",
+    "ownerId": "founder-1",
+    "verificationStatus": "VERIFIED",
+    "isPublished": true,
+    "readinessScore": 50,
+    "createdAt": "2026-07-21T09:04:55.747Z",
+    "updatedAt": "2026-07-21T09:04:55.762Z"
+  },
+  {
+    "companyName": "abc",
+    "tagline": "abc",
+    "industry": "Healthcare AI",
+    "description": "",
+    "problem": "abc",
+    "solution": "abc1",
+    "marketSize": "4 lakhs",
+    "businessModel": "B2B Enterprise SaaS",
+    "revenue": 0,
+    "monthlyGrowthRate": 10,
+    "traction": "",
+    "fundingStage": "SEED",
+    "amountRaising": 1500000,
+    "valuationCap": 8000000,
+    "geography": "San Francisco, CA",
+    "website": "abc.com",
+    "pitchDeckUrl": "",
+    "pitchDeckTextContent": "",
+    "demoVideoUrl": "",
+    "teamMembers": [
+      {
+        "name": "",
+        "role": "",
+        "bio": "",
+        "avatarUrl": "",
+        "linkedinUrl": ""
+      }
+    ],
+    "id": "startup-1784625567684",
+    "ownerId": "founder-1",
+    "verificationStatus": "VERIFIED",
+    "isPublished": true,
+    "readinessScore": 50,
+    "createdAt": "2026-07-21T09:19:27.684Z",
+    "updatedAt": "2026-07-21T09:19:27.700Z"
+  },
+  {
+    "companyName": "fundify",
+    "tagline": "startup to investors",
+    "industry": "b2b saas ",
+    "description": "",
+    "problem": "abc",
+    "solution": "we provide abc solution by doing xyz ",
+    "marketSize": "3000000 lacs",
+    "businessModel": "sas applications",
+    "revenue": 190,
+    "monthlyGrowthRate": 10,
+    "traction": "",
+    "fundingStage": "PRE_SEED",
+    "amountRaising": 90000,
+    "valuationCap": 5000000,
+    "geography": "chandigarh ",
+    "website": "fundify.com",
+    "pitchDeckUrl": "",
+    "pitchDeckTextContent": "hi investors we a re sas company solving this by doing that ",
+    "demoVideoUrl": "",
+    "teamMembers": [
+      {
+        "name": "priyansh ",
+        "role": "ceo",
+        "bio": "hi iam an ai enthusiast and a startup founder check out my work ",
+        "avatarUrl": "",
+        "linkedinUrl": "https:/priyansh123.linkedin.com"
+      }
+    ],
+    "id": "startup-1784626216738",
+    "ownerId": "founder-1",
+    "verificationStatus": "VERIFIED",
+    "isPublished": true,
+    "readinessScore": 70,
+    "createdAt": "2026-07-21T09:30:16.738Z",
+    "updatedAt": "2026-07-21T09:30:16.752Z"
+  }
+]

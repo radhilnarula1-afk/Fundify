@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const investorController_js_1 = require("../controllers/investorController.js");
+const router = (0, express_1.Router)();
+router.get('/me', investorController_js_1.InvestorController.getMe);
+router.post('/', investorController_js_1.InvestorController.createOrUpdate);
+router.get('/matches', investorController_js_1.InvestorController.getMatches);
+router.get('/watchlist', investorController_js_1.InvestorController.getWatchlist);
+router.post('/watchlist/:startupId', investorController_js_1.InvestorController.toggleWatchlist);
+exports.default = router;

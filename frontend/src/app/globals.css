@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-slate-900 dark:bg-ink-950 dark:text-white antialiased font-sans selection:bg-slate-300 selection:text-black dark:selection:bg-white dark:selection:text-black transition-colors duration-200 min-h-screen;
+}
+
+/* Editorial Zara Minimalist Panels & LinkedIn Structured Cards */
+.editorial-panel {
+  @apply bg-slate-100 dark:bg-ink-900 border border-slate-200 dark:border-slate-800;
+}
+
+.editorial-card {
+  @apply bg-white dark:bg-ink-950 border border-slate-200 dark:border-slate-800 transition-all duration-200;
+}
+
+.editorial-card:hover {
+  @apply border-slate-400 dark:border-slate-700;
+}
+
+/* Toast slide-in */
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-toastIn {
+  animation: toastIn 0.18s ease-out;
+}
+
+/* Custom crisp scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-slate-100 dark:bg-ink-950;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-800 rounded;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400 dark:bg-slate-700;
+}

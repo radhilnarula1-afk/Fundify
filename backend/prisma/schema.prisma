@@ -1,0 +1,203 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  FOUNDER
+  INVESTOR
+  ADMIN
+}
+
+enum FundingStage {
+  PRE_SEED
+  SEED
+  SERIES_A
+  SERIES_B
+  GROWTH
+}
+
+enum VerificationStatus {
+  UNVERIFIED
+  PENDING
+  VERIFIED
+  REJECTED
+}
+
+model User {
+  id            String   @id @default(uuid())
+  email         String   @unique
+  name          String
+  role          Role?
+  googleId      String?  @unique
+  avatarUrl     String?
+  title         String?
+  company       String?
+  bio           String?  @db.Text
+  location      String?
+  linkedinUrl   String?
+  website       String?
+  skillsOrFocus String[]
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  startups         Startup[]
+  investor         Investor?
+  sentMessages     Message[] @relation("SentMessages")
+  receivedMessages Message[] @relation("ReceivedMessages")
+}
+
+model Startup {
+  id                   String             @id @default(uuid())
+  ownerId              String
+  companyName          String
+  tagline              String
+  industry             String
+  description          String             @db.Text
+  problem              String             @db.Text
+  solution             String             @db.Text
+  marketSize           String
+  businessModel        String
+  revenue              Float              @default(0)
+  monthlyGrowthRate    Float?
+  traction             String             @db.Text
+  fundingStage         FundingStage
+  amountRaising        Float
+  valuationCap         Float
+  geography            String
+  logoUrl              String?
+  teamMembers          Json?
+  website              String?
+  pitchDeckUrl         String?
+  pitchDeckTextContent String?            @db.Text
+  demoVideoUrl         String?
+  documentUrls         String[]
+  verificationStatus   VerificationStatus @default(PENDING)
+  isPublished          Boolean            @default(false)
+  readinessScore       Float?
+  embedding            Unsupported("vector(768)")?
+
+  owner                User               @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  analyses             StartupAnalysis[]
+  memos                InvestmentMemo[]
+  matches              MatchResult[]
+  watchlistedBy        Watchlist[]
+  messages             Message[]
+
+  createdAt            DateTime           @default(now())
+  updatedAt            DateTime           @updatedAt
+
+  @@index([industry, fundingStage, isPublished])
+}
+
+model Investor {
+  id                 String             @id @default(uuid())
+  userId             String             @unique
+  firmName           String
+  investorType       String
+  bio                String             @db.Text
+  website            String?
+  linkedinUrl        String?
+  verificationStatus VerificationStatus @default(VERIFIED)
+  
+  // Thesis stored as JSON
+  thesisJson         Json
+  pastInvestments    Json
+
+  user               User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  memos              InvestmentMemo[]
+  matches            MatchResult[]
+  watchlist          Watchlist[]
+
+  createdAt          DateTime           @default(now())
+  updatedAt          DateTime           @updatedAt
+}
+
+model MatchResult {
+  id          String   @id @default(uuid())
+  startupId   String
+  investorId  String
+  score       Float
+  factorsJson Json
+  explanation String   @db.Text
+  highlights  String[]
+  concerns    String[]
+
+  startup     Startup  @relation(fields: [startupId], references: [id], onDelete: Cascade)
+  investor    Investor @relation(fields: [investorId], references: [id], onDelete: Cascade)
+
+  createdAt   DateTime @default(now())
+}
+
+model StartupAnalysis {
+  id                    String   @id @default(uuid())
+  startupId             String
+  executiveSummary      String   @db.Text
+  strengths             String[]
+  weaknesses            String[]
+  risksJson             Json
+  readinessScore        Float
+  categoryScoresJson    Json
+  improvementSuggestions String[]
+  missingElements       String[]
+  deckSignalScore       Float
+  demoVideoSignalScore  Float?
+  modelVersion          String   @default("claude-3-5-sonnet")
+
+  startup               Startup  @relation(fields: [startupId], references: [id], onDelete: Cascade)
+
+  createdAt             DateTime @default(now())
+}
+
+model InvestmentMemo {
+  startupId              String
+  investorId             String
+  businessSummary        String   @db.Text
+  marketAnalysis         String   @db.Text
+  competitiveAnalysis    String   @db.Text
+  revenueSummary         String   @db.Text
+  keyRisks               String[]
+  questionsToAsk         String[]
+  recommendation         String
+  recommendationRationale String  @db.Text
+  modelVersion           String   @default("claude-3-5-sonnet")
+
+  startup                Startup  @relation(fields: [startupId], references: [id], onDelete: Cascade)
+  investor               Investor @relation(fields: [investorId], references: [id], onDelete: Cascade)
+
+  createdAt              DateTime @default(now())
+
+  @@id([startupId, investorId])
+}
+
+model Watchlist {
+  investorId String
+  startupId  String
+  createdAt  DateTime @default(now())
+
+  investor   Investor @relation(fields: [investorId], references: [id], onDelete: Cascade)
+  startup    Startup  @relation(fields: [startupId], references: [id], onDelete: Cascade)
+
+  @@id([investorId, startupId])
+}
+
+model Message {
+  id          String   @id @default(uuid())
+  senderId    String
+  recipientId String
+  startupId   String?
+  content     String   @db.Text
+  read        Boolean  @default(false)
+
+  sender      User     @relation("SentMessages", fields: [senderId], references: [id], onDelete: Cascade)
+  recipient   User     @relation("ReceivedMessages", fields: [recipientId], references: [id], onDelete: Cascade)
+  startup     Startup? @relation(fields: [startupId], references: [id], onDelete: SetNull)
+
+  createdAt   DateTime @default(now())
+
+  @@index([senderId, recipientId])
+}

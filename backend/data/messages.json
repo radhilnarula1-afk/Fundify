@@ -1,0 +1,46 @@
+[
+  {
+    "id": "msg-1",
+    "senderId": "investor-user-1",
+    "recipientId": "founder-1",
+    "startupId": "startup-1",
+    "content": "Hi Dr. Rostova, loved the AetherHealth AI profile and pitch deck on Fundify. We invest heavily in Healthtech AI out of Vanguard. Would love to schedule a 30-min intro call next week!",
+    "read": true,
+    "createdAt": "2026-07-21T08:30:00.000Z"
+  },
+  {
+    "id": "msg-2",
+    "senderId": "founder-1",
+    "recipientId": "investor-user-1",
+    "startupId": "startup-1",
+    "content": "Thanks Alexandre! We would be thrilled to connect. Does Tuesday at 10 AM PST work for your team?",
+    "read": true,
+    "createdAt": "2026-07-21T09:15:00.000Z"
+  },
+  {
+    "id": "msg-3",
+    "senderId": "investor-user-1",
+    "recipientId": "founder-1",
+    "startupId": "startup-1",
+    "content": "Tuesday at 10 AM PST works perfectly! Calendar invite sent. Looking forward to reviewing the AetherHealth clinical trial data room with our healthcare partner.",
+    "read": true,
+    "createdAt": "2026-07-21T09:42:00.000Z"
+  },
+  {
+    "id": "msg-1784742328143",
+    "senderId": "test1@gmail.com",
+    "recipientId": "founder-lattafa",
+    "content": "hey i liked your company would like to reach out and invest ",
+    "read": false,
+    "createdAt": "2026-07-22T17:45:28.143Z"
+  },
+  {
+    "id": "msg-1784787512787",
+    "senderId": "test1@gmail.com",
+    "recipientId": "test1@gmail.com",
+    "startupId": "83322b83-df43-4bc3-aa5d-840a59a44350",
+    "content": "hi i am interested can we schedule a meeting?",
+    "read": false,
+    "createdAt": "2026-07-23T06:18:32.787Z"
+  }
+]

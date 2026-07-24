@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const startupController_js_1 = require("../controllers/startupController.js");
+const router = (0, express_1.Router)();
+router.get('/', startupController_js_1.StartupController.getAll);
+router.get('/mine', startupController_js_1.StartupController.getMine);
+router.get('/:id', startupController_js_1.StartupController.getById);
+router.post('/', startupController_js_1.StartupController.create);
+router.put('/:id', startupController_js_1.StartupController.update);
+router.post('/:id/publish', startupController_js_1.StartupController.togglePublish);
+exports.default = router;

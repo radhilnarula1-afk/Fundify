@@ -1,0 +1,24 @@
+{
+  "name": "fundify-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fundify — AI-powered venture capital operating system",
+  "workspaces": [
+    "shared",
+    "backend",
+    "frontend",
+    "ai"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "build:shared": "npm --workspace=shared run build",
+    "build:backend": "npm --workspace=backend run build",
+    "build:frontend": "npm --workspace=frontend run build",
+    "build:ai": "npm --workspace=ai run build",
+    "build": "npm run build:shared && npm run build:ai && npm run build:backend && npm run build:frontend"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

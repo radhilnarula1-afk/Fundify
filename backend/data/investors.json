@@ -1,0 +1,55 @@
+[
+  {
+    "id": "investor-1",
+    "userId": "investor-user-1",
+    "firmName": "Vanguard Cyber & Health Ventures",
+    "investorType": "VC",
+    "bio": "Early-stage venture capital firm investing $1M-$5M in high-conviction B2B AI, Healthcare, and Cybersecurity startups across North America.",
+    "website": "https://vanguardvh.vc",
+    "linkedinUrl": "https://linkedin.com/company/vanguard-vh",
+    "thesis": {
+      "industries": [
+        "Healthcare AI",
+        "Cybersecurity",
+        "Enterprise B2B SaaS",
+        "Cloud Infrastructure / GenAI"
+      ],
+      "stages": [
+        "PRE_SEED",
+        "SEED",
+        "SERIES_A"
+      ],
+      "geography": [
+        "San Francisco, CA (US)",
+        "New York, NY (US)",
+        "Austin, TX (US)"
+      ],
+      "ticketSizeMin": 500000,
+      "ticketSizeMax": 3000000,
+      "maxValuationCap": 20000000,
+      "minRevenue": 10000,
+      "businessModels": [
+        "SaaS",
+        "API usage-based"
+      ],
+      "riskAppetite": "BALANCED"
+    },
+    "pastInvestments": [
+      {
+        "companyName": "BioSynthetix",
+        "stage": "Seed",
+        "year": 2024,
+        "description": "AI drug discovery platform acquired by Novartis"
+      },
+      {
+        "companyName": "VaultGuard",
+        "stage": "Series A",
+        "year": 2025,
+        "description": "Cloud identity security platform"
+      }
+    ],
+    "verificationStatus": "VERIFIED",
+    "createdAt": "2025-09-01T00:00:00.000Z",
+    "updatedAt": "2026-07-22T08:51:28.756Z"
+  }
+]
